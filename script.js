@@ -11,6 +11,7 @@
       docTitle: "Hamza Mohamed Mahamoud · Ingénieur en génie civil",
       skip: "Aller au contenu", brandRole: "Ingénieur génie civil",
       navProfile: "Profil", navExpertise: "Expertise", navProjects: "Projets", navCareer: "Parcours", navEducation: "Formation", navContact: "Contact",
+      photoAlt: "Portrait de Hamza Mohamed Mahamoud, ingénieur en génie civil",
       cvShort: "CV PDF", heroEyebrow: "Disponible pour missions et collaborations", heroIam: "Je suis",
       heroLead: "Je conçois des bâtiments, je supervise des chantiers et je forme les techniciens du bâtiment de demain, à Djibouti.",
       ctaProjects: "Voir les projets", ctaCv: "Télécharger le CV",
@@ -33,6 +34,7 @@
       docTitle: "Hamza Mohamed Mahamoud · Civil Engineer",
       skip: "Skip to content", brandRole: "Civil engineer",
       navProfile: "Profile", navExpertise: "Expertise", navProjects: "Projects", navCareer: "Career", navEducation: "Education", navContact: "Contact",
+      photoAlt: "Portrait of Hamza Mohamed Mahamoud, civil engineer",
       cvShort: "CV PDF", heroEyebrow: "Available for projects and collaborations", heroIam: "I am a",
       heroLead: "I design buildings, supervise construction sites and train tomorrow's building technicians, in Djibouti.",
       ctaProjects: "See the projects", ctaCv: "Download my CV",
@@ -132,6 +134,7 @@
     $("#summary").textContent = L(CV.summary);
     $("#factLocation").textContent = L(CV.location);
     $("#mClose").setAttribute("aria-label", t("close"));
+    $("#portraitImg").alt = t("photoAlt");
     renderStats(); renderServices(); renderProjects(); renderTimeline(); renderEducation();
     observeReveals(); observeCounters();
     restartRoles();

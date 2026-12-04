@@ -77,6 +77,9 @@ body{{font:400 9.5pt/1.4 Plex,sans-serif;color:#13202f}}
 .side::after{{content:"";position:absolute;left:0;right:0;bottom:0;height:3mm;background:#d9480f}}
 .badge{{width:17mm;height:17mm;border:1mm solid #f3f0e8;display:grid;place-items:center;font:900 17pt Archivo;color:#f3f0e8;position:relative;margin-bottom:6mm}}
 .badge::after{{content:"";position:absolute;right:-2.6mm;bottom:-2.6mm;width:5mm;height:5mm;background:#d9480f}}
+.photo{{width:40mm;height:53.3mm;border:.8mm solid #f3f0e8;position:relative;margin-bottom:5mm}}
+.photo img{{display:block;width:100%;height:100%;object-fit:cover}}
+.photo::after{{content:"";position:absolute;right:-2.8mm;bottom:-2.8mm;width:5.5mm;height:5.5mm;background:#d9480f}}
 .side h2{{font:500 7.6pt PlexMono,monospace;letter-spacing:.12em;text-transform:uppercase;color:#f0a476;margin:5mm 0 2.2mm;padding-bottom:1.4mm;border-bottom:.25mm solid rgba(233,229,219,.25)}}
 .side ul{{list-style:none;margin:0;padding:0}}
 .contact li{{display:flex;gap:2.4mm;align-items:flex-start;margin:0 0 1.8mm;font-size:8.3pt;word-break:break-word}}
@@ -115,7 +118,7 @@ body{{font:400 9.5pt/1.4 Plex,sans-serif;color:#13202f}}
 .foot{{margin-top:3mm;font:400 7.4pt PlexMono,monospace;color:#8a929c;display:flex;justify-content:space-between}}
 </style></head><body><div class="page">
 <aside class="side">
-  <div class="badge">{E(d['initials'])}</div>
+  <div class="photo"><img src="{(ROOT / 'img' / 'hamza-cv.jpg').as_uri()}" alt=""></div>
   <h2>{T['contact']}</h2>
   <ul class="contact">
     <li>{ICON['phone']}<span>{E(d['phone'])}</span></li>
@@ -131,7 +134,7 @@ body{{font:400 9.5pt/1.4 Plex,sans-serif;color:#13202f}}
 <main class="main">
   <h1 class="name">{E(d['name'])}</h1>
   <p class="title">{E(L(d['title']))}</p>
-  <p class="motto">“{E(L(d['motto']))}”</p>
+  <p class="motto">{('« ' + E(L(d['motto']).rstrip('.')) + ' »') if lang == 'fr' else ('“' + E(L(d['motto'])) + '”')}</p>
   <h2><b>01</b>{T['profile']}</h2>
   <p class="summary">{E(L(d['summary']))}</p>
   <div class="exp-tags">{expertise}</div>
