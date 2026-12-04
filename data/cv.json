@@ -194,12 +194,12 @@
         "fr": [
           "Enseignement en Bac Pro Construction et Réhabilitation, classes de terminale.",
           "Modules d'organisation de chantier et d'étude de prix.",
-          "Encadrement de projets d'élèves, dont un projet d'aménagement et d'évacuation des eaux pluviales."
+          "Encadrement de projets d'élèves, dont la construction d'une tribune pour le LIC."
         ],
         "en": [
           "Teaching final-year students of the Bac Pro Construction and Rehabilitation programme.",
           "Courses in site organisation and cost estimating.",
-          "Supervising student projects, including a site development and rainwater drainage project."
+          "Supervising student projects, including the construction of a grandstand (tribune) for the LIC."
         ]
       }
     },
@@ -327,8 +327,8 @@
         "en": "Independent design"
       },
       "text": {
-        "fr": "Plans complets de plus de 82 villas à Djibouti, réalisés en indépendant pour des maîtres d'ouvrage.",
-        "en": "Complete drawings for more than 82 villas in Djibouti, produced independently for property owners."
+        "fr": "Plans de plus de 82 villas à Djibouti, dont 10 à Gabode, d'autres à Balbala, à Boulaos et ailleurs : du F3 de plain-pied au F5 en R+1.",
+        "en": "Plans for more than 82 villas across Djibouti, including 10 in Gabode and others in Balbala, Boulaos and beyond: from single-storey F3 homes to two-storey F5 villas."
       },
       "role": {
         "fr": "Concepteur",
@@ -337,7 +337,8 @@
       "tools": [
         "AutoCAD",
         "ArchiCAD"
-      ]
+      ],
+      "anchor": "#villas"
     },
     {
       "id": "schools",
@@ -435,30 +436,26 @@
       ]
     },
     {
-      "id": "drainage",
+      "id": "tribune",
       "cat": "teach",
-      "year": "2026",
-      "fig": "drain",
+      "fig": "tribune",
       "title": {
-        "fr": "Projet eaux pluviales",
-        "en": "Rainwater drainage project"
+        "fr": "Tribune du LIC",
+        "en": "LIC grandstand"
       },
       "kicker": {
         "fr": "Lycée Industriel et Commercial",
         "en": "Lycée Industriel et Commercial"
       },
       "text": {
-        "fr": "Projet intégré d'aménagement et d'évacuation des eaux pluviales, réalisé par les élèves de Bac Pro Construction et Réhabilitation.",
-        "en": "Integrated site development and rainwater drainage project, carried out by Bac Pro Construction and Rehabilitation students."
+        "fr": "Construction d'une tribune pour le Lycée Industriel et Commercial, un chantier mené avec les élèves de Bac Pro Construction et Réhabilitation.",
+        "en": "Construction of a grandstand for the Lycée Industriel et Commercial, built with Bac Pro Construction and Rehabilitation students."
       },
       "role": {
         "fr": "Enseignant encadrant",
         "en": "Supervising teacher"
       },
-      "tools": [
-        "Organisation de chantier",
-        "Étude de prix"
-      ]
+      "tools": []
     },
     {
       "id": "chiefplanner",
@@ -675,5 +672,393 @@
       "fr": "Programmation : Python et JavaScript",
       "en": "Programming: Python and JavaScript"
     }
-  ]
+  ],
+  "villas": {
+    "intro": {
+      "fr": "Depuis 2021, je conçois en indépendant les plans de villas pour des particuliers à Djibouti. Chaque projet est adapté au terrain, au budget et à la famille : villas de plain-pied ou en R+1, du F3 au F5. Voici quelques exemples types de ce que je dessine.",
+      "en": "Since 2021 I have been designing villas for private clients in Djibouti as an independent designer. Each project is adapted to the plot, the budget and the family: single-storey or two-storey (G+1) homes, from F3 to F5. Here are a few typical examples of what I draw."
+    },
+    "places": [
+      {
+        "name": "Gabode",
+        "count": 10
+      },
+      {
+        "name": "Balbala"
+      },
+      {
+        "name": "Boulaos"
+      },
+      {
+        "name": {
+          "fr": "Autres quartiers de Djibouti",
+          "en": "Other parts of Djibouti"
+        }
+      }
+    ],
+    "types": [
+      {
+        "id": "f5",
+        "code": "F5",
+        "levels": "R+1",
+        "levelsEn": "G+1",
+        "bedrooms": 4,
+        "title": {
+          "fr": "Villa F5 en R+1",
+          "en": "F5 villa, G+1"
+        },
+        "text": {
+          "fr": "Grande maison familiale sur deux niveaux : pièces de vie et une chambre au rez-de-chaussée, trois chambres et une terrasse à l'étage.",
+          "en": "Large family home on two levels: living spaces and one bedroom on the ground floor, three bedrooms and a terrace upstairs."
+        },
+        "plans": [
+          {
+            "lvl": "rdc",
+            "w": 12,
+            "h": 10,
+            "rooms": [
+              {
+                "k": "sejour",
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 6
+              },
+              {
+                "k": "cuisine",
+                "x": 7,
+                "y": 0,
+                "w": 5,
+                "h": 4
+              },
+              {
+                "k": "escalier",
+                "x": 7,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "sdb",
+                "x": 9,
+                "y": 4,
+                "w": 3,
+                "h": 3
+              },
+              {
+                "k": "ch1",
+                "x": 0,
+                "y": 6,
+                "w": 7,
+                "h": 4
+              },
+              {
+                "k": "entree",
+                "x": 7,
+                "y": 7,
+                "w": 5,
+                "h": 3
+              }
+            ]
+          },
+          {
+            "lvl": "etage",
+            "w": 12,
+            "h": 10,
+            "rooms": [
+              {
+                "k": "ch2",
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 5
+              },
+              {
+                "k": "ch3",
+                "x": 0,
+                "y": 5,
+                "w": 7,
+                "h": 5
+              },
+              {
+                "k": "ch4",
+                "x": 7,
+                "y": 0,
+                "w": 5,
+                "h": 4
+              },
+              {
+                "k": "escalier",
+                "x": 7,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "sdb",
+                "x": 9,
+                "y": 4,
+                "w": 3,
+                "h": 3
+              },
+              {
+                "k": "terrasse",
+                "x": 7,
+                "y": 7,
+                "w": 5,
+                "h": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4r1",
+        "code": "F4",
+        "levels": "R+1",
+        "levelsEn": "G+1",
+        "bedrooms": 3,
+        "title": {
+          "fr": "Villa F4 en R+1",
+          "en": "F4 villa, G+1"
+        },
+        "text": {
+          "fr": "Maison compacte sur deux niveaux, idéale pour une parcelle réduite : séjour et cuisine au rez-de-chaussée, trois chambres à l'étage.",
+          "en": "Compact two-level home, ideal for a small plot: living room and kitchen on the ground floor, three bedrooms upstairs."
+        },
+        "plans": [
+          {
+            "lvl": "rdc",
+            "w": 10,
+            "h": 10,
+            "rooms": [
+              {
+                "k": "sejourSam",
+                "x": 0,
+                "y": 0,
+                "w": 6,
+                "h": 10
+              },
+              {
+                "k": "cuisine",
+                "x": 6,
+                "y": 0,
+                "w": 4,
+                "h": 4
+              },
+              {
+                "k": "escalier",
+                "x": 6,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "wc",
+                "x": 8,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "entree",
+                "x": 6,
+                "y": 7,
+                "w": 4,
+                "h": 3
+              }
+            ]
+          },
+          {
+            "lvl": "etage",
+            "w": 10,
+            "h": 10,
+            "rooms": [
+              {
+                "k": "ch1",
+                "x": 0,
+                "y": 0,
+                "w": 6,
+                "h": 5
+              },
+              {
+                "k": "ch2",
+                "x": 0,
+                "y": 5,
+                "w": 6,
+                "h": 5
+              },
+              {
+                "k": "ch3",
+                "x": 6,
+                "y": 0,
+                "w": 4,
+                "h": 4
+              },
+              {
+                "k": "escalier",
+                "x": 6,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "sdb",
+                "x": 8,
+                "y": 4,
+                "w": 2,
+                "h": 3
+              },
+              {
+                "k": "terrasse",
+                "x": 6,
+                "y": 7,
+                "w": 4,
+                "h": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4rdc",
+        "code": "F4",
+        "levels": "RDC",
+        "levelsEn": "Ground floor",
+        "bedrooms": 3,
+        "title": {
+          "fr": "Villa F4 de plain-pied",
+          "en": "F4 single-storey villa"
+        },
+        "text": {
+          "fr": "Toute la maison sur un seul niveau : un grand séjour, la cuisine et trois chambres desservies par un dégagement.",
+          "en": "The whole house on one level: a large living room, the kitchen and three bedrooms off a hallway."
+        },
+        "plans": [
+          {
+            "lvl": "rdc",
+            "w": 14,
+            "h": 11,
+            "rooms": [
+              {
+                "k": "sejour",
+                "x": 0,
+                "y": 0,
+                "w": 8,
+                "h": 5.5
+              },
+              {
+                "k": "cuisine",
+                "x": 8,
+                "y": 0,
+                "w": 6,
+                "h": 3.5
+              },
+              {
+                "k": "sdb",
+                "x": 8,
+                "y": 3.5,
+                "w": 3,
+                "h": 2
+              },
+              {
+                "k": "wc",
+                "x": 11,
+                "y": 3.5,
+                "w": 3,
+                "h": 2
+              },
+              {
+                "k": "couloir",
+                "x": 0,
+                "y": 5.5,
+                "w": 14,
+                "h": 1.2
+              },
+              {
+                "k": "ch1",
+                "x": 0,
+                "y": 6.7,
+                "w": 5,
+                "h": 4.3
+              },
+              {
+                "k": "ch2",
+                "x": 5,
+                "y": 6.7,
+                "w": 4.5,
+                "h": 4.3
+              },
+              {
+                "k": "ch3",
+                "x": 9.5,
+                "y": 6.7,
+                "w": 4.5,
+                "h": 4.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "code": "F3",
+        "levels": "RDC",
+        "levelsEn": "Ground floor",
+        "bedrooms": 2,
+        "title": {
+          "fr": "Villa F3 de plain-pied",
+          "en": "F3 single-storey villa"
+        },
+        "text": {
+          "fr": "Villa de plain-pied à deux chambres, avec un séjour, une cuisine et une salle d'eau : une solution économique pour une petite famille.",
+          "en": "Single-storey villa with two bedrooms, a living room, a kitchen and a bathroom: an affordable option for a small family."
+        },
+        "plans": [
+          {
+            "lvl": "rdc",
+            "w": 12,
+            "h": 9,
+            "rooms": [
+              {
+                "k": "sejour",
+                "x": 0,
+                "y": 0,
+                "w": 7,
+                "h": 5
+              },
+              {
+                "k": "cuisine",
+                "x": 7,
+                "y": 0,
+                "w": 5,
+                "h": 3
+              },
+              {
+                "k": "sdb",
+                "x": 7,
+                "y": 3,
+                "w": 5,
+                "h": 2
+              },
+              {
+                "k": "ch1",
+                "x": 0,
+                "y": 5,
+                "w": 6,
+                "h": 4
+              },
+              {
+                "k": "ch2",
+                "x": 6,
+                "y": 5,
+                "w": 6,
+                "h": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }
