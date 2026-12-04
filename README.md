@@ -2,7 +2,7 @@
 
 Bilingual (French / English) portfolio and CV of Hamza Mohamed Mahamoud, civil engineer in Djibouti.
 
-Live: https://hamza-genie-civil.vercel.app
+Live: https://ingenieurhamza.vercel.app
 
 ## What's inside
 - `index.html`, `styles.css`, `script.js`: static site, no framework, no build step needed to serve it

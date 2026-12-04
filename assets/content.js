@@ -8,7 +8,7 @@ window.CV = {
  "phoneHref": "+25377230724",
  "whatsapp": "https://wa.me/25377230724",
  "github": "https://github.com/ThegreatHamza",
- "site": "hamza-genie-civil.vercel.app",
+ "site": "ingenieurhamza.vercel.app",
  "location": {
   "fr": "Balbala, Djibouti",
   "en": "Balbala, Djibouti"
