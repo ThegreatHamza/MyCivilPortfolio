@@ -2,9 +2,27 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "hamza-genie-civil.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "hamza-genie-civil.vercel.app"
+        }
+      ],
       "destination": "https://ingenieurhamza.vercel.app/:path*",
       "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "en"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": false
     }
-  ]
+  ],
+  "cleanUrls": false
 }
